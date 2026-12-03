@@ -41,4 +41,5 @@ RUN groupadd \
   && usermod \
     --append \
     --groups docker \
-    kloud
+    kloud \
+  && chmod 0440 /etc/sudoers.d/nopasswd
