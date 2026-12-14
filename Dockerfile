@@ -14,6 +14,7 @@ COPY src/rootfs /
 ### Install helper requirements
 RUN DEBIAN_FRONTEND=noninteractive \
   apt-get update \
+  && apt-get upgrade -y \
   && apt-get install -y --no-install-recommends \
     locales \
   && locale-gen \
